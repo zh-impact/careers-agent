@@ -1,0 +1,12 @@
+# Operating System
+.DS_Store
+
+# Programing Languages (Node.js)
+node_modules
+
+# Environment Variables
+.env
+
+# Crawlee
+storage
+crawled-data.json

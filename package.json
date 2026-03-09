@@ -1,0 +1,26 @@
+{
+  "name": "careers-agent",
+  "description": "",
+  "keywords": [],
+  "version": "0.1.0",
+  "author": "Zed",
+  "license": "MIT",
+  "type": "module",
+  "main": "src/index.ts",
+  "scripts": {
+    "start": "tsx src/index.ts",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "crawlee": "^3.16.0",
+    "playwright": "^1.58.2"
+  },
+  "devDependencies": {
+    "tsx": "^4.21.0"
+  },
+  "prettier": {
+    "semi": false,
+    "singleQuote": true
+  },
+  "packageManager": "pnpm@10.30.1"
+}
