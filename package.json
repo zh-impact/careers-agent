@@ -1,8 +1,8 @@
 {
   "name": "careers-agent",
-  "description": "",
-  "keywords": [],
   "version": "0.1.0",
+  "description": "A web crawler that extracts job listings from career pages",
+  "keywords": ["crawler", "jobs", "web scraping"],
   "author": "Zed",
   "license": "MIT",
   "type": "module",

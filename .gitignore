@@ -9,4 +9,4 @@ node_modules
 
 # Crawlee
 storage
-crawled-data.json
+output

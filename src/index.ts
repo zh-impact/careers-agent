@@ -18,4 +18,4 @@ const crawler = new PlaywrightCrawler({
 
 await crawler.run(['https://crawlee.dev'])
 
-await crawler.exportData('crawled-data.json')
+await crawler.exportData('output/crawled-data.json')
